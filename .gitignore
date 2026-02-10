@@ -1,0 +1,8 @@
+.env.local
+.env.prod
+.env.test
+
+.idea
+
+node_modules
+dist
